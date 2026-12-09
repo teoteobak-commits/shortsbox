@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-09",
+    "slug": "bangkok",
+    "youtube_id": "e6qqC2NXq8w"
+  },
+  {
     "date": "2026-12-08",
     "slug": "tokyo",
     "youtube_id": "5a1cZh6okns"
@@ -293,10 +298,5 @@
     "date": "2026-10-11",
     "slug": "danang",
     "youtube_id": "enIVg9mK064"
-  },
-  {
-    "date": "2026-10-10",
-    "slug": "bangkok",
-    "youtube_id": "KPtyPBThnG8"
   }
 ]
