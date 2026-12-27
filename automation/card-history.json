@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-27",
+    "slug": "osaka",
+    "youtube_id": "ry3kJCeyCzU"
+  },
+  {
     "date": "2026-12-26",
     "slug": "jeju",
     "youtube_id": "qDr-sevJ8ds"
@@ -293,10 +298,5 @@
     "date": "2026-10-29",
     "slug": "tokyo",
     "youtube_id": "U0NGCRbzEyo"
-  },
-  {
-    "date": "2026-10-28",
-    "slug": "osaka",
-    "youtube_id": "WFiDnPHyRL8"
   }
 ]
